@@ -6,6 +6,6 @@
   <head>
     <title>
        sample Page to save
-<\title>
-    <\head>
-  <\html>
+</title>
+    </head>
+  </html>
